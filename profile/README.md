@@ -11,7 +11,7 @@ The name comes from the Sanskrit root **_īś_** (ईश्), "to govern, comman
 | [ish-examples](https://github.com/ish-harness/ish-examples) | Example projects in Python, TypeScript, Go, C#, Java and Rust |
 | [ish-benchmarks](https://github.com/ish-harness/ish-benchmarks) | Benchmark suites and results for ISH and comparable agent frameworks |
 | [ish-harness](https://github.com/ish-harness/ish-harness) | The core harness: Rust kernel and language SDKs |
-| [ish-code](https://github.com/ish-harness/ish-code) | Interactive Rust coding-agent CLI built on ish-harness |
+| [ish-code](https://github.com/ish-harness/ish-code) | Standalone Rust coding-agent CLI built on ISH (Isolated State Harness) |
 | [ish-harness.github.io](https://github.com/ish-harness/ish-harness.github.io) | Documentation site ([ish-harness.github.io](https://ish-harness.github.io/)) |
 
 ## Research
